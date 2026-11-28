@@ -3,7 +3,7 @@
 > DebugPlus but better?!
 
 
-Author: **SenkuMC** | Version: **1.0.1**
+Author: **SenkuMC** | Version: **1.0**
 
 ---
 
@@ -78,9 +78,7 @@ Enhancements, seals and editions come from the game's own pools, so modded ones 
 
 - Balatro with [Steamodded](https://github.com/Steamodded/smods)
 - Android is the main target. The window also works on desktop, where **F8** toggles it.
-
-Developed and checked against Balatro 1.0.1o and Steamodded v26.1002.0.
-
+- 
 ---
 
 ## Installation
