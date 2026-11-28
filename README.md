@@ -2,7 +2,6 @@
 
 > DebugPlus but better?!
 
-A Balatro mod for **Steamodded** built for **Android**. It puts a floating icon on screen that opens a live log window and a cheat menu, so you can debug your mods and test runs without a PC or a console.
 
 Author: **SenkuMC** | Version: **1.0.1**
 
@@ -91,21 +90,6 @@ Developed and checked against Balatro 1.0.1o and Steamodded v26.1002.0.
 3. Put the `DebugRemake` folder inside your Balatro `Mods` folder.
 4. Start the game. The floating icon appears on the right side of the screen.
 
-Folder layout:
-
-```
-Mods/
-└── DebugRemake/
-    ├── DebugRemake.json
-    ├── main.lua
-    ├── config.lua
-    └── assets/
-        ├── 1x/senku.png
-        └── 2x/senku.png
-```
-
----
-
 ## How to use
 
 1. Tap the icon to open the window.
@@ -126,4 +110,4 @@ Mods/
 
 ## Credits
 
-Made by SenkuMC. Inspired by DebugPlus.
+Inspired by DebugPlus.
